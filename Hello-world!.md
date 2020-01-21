@@ -51,7 +51,7 @@ Optional tags can be used in many places in a CodeDog script and will be seen ag
 ## Classes
 
 Classes make up the meat of a typical script.
-In this example, lines 22-26, there is only one class, GLOBAL, and GLOBAL is composed of just one function, runProg.
+In this example, lines 22-26, there is only one class, GLOBAL, and GLOBAL is composed of just one function, sayHello.
 In a typical application this will be much bigger.
 Meanwhile, the build spec and the tag spec stay relatively small as scripts grow more complicated.
 
