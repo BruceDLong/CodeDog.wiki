@@ -38,6 +38,8 @@ A CodeDog script is used to generate programs for different platforms & language
 The builds, lines 4-7 above, determine the names of the directories that will be generated (ie. LinuxBuild) and can also optionally include tags such as which platform, language, priority, etc. to generate.
 Easily toggle builds on and off with comments.
 
+If no build spec is included, CodeDog will default to the system type you're currently running.
+
 ## Tags
 
 A common theme in CodeDog is the use of tags.
