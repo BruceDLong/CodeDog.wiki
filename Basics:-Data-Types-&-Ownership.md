@@ -1,5 +1,3 @@
-# Basics
-
 When declaring variables in CodeDog, both an ownership type and data type are specified.
 
 ## Data Types
