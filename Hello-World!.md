@@ -9,7 +9,7 @@ LinuxBuild: Platform='Linux' CPU='amd64' Lang='CPP' optimize='speed';
 
 // TAGS
 Title = "Hello World"
-FileName = "helloworld"
+FileName = "helloWorld"
 Version = "1.0"
 CopyrightMesg = "Public Domain"
 Authors = "Bruce Long"
