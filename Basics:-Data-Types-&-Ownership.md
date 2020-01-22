@@ -31,7 +31,7 @@ me double: pi <- 3.1415926535897
 ```
 ### Ranges
 
-An integer restricted to a range of values.
+A range of integers can be specified. Currently this defaults to int. In the future this will be adjusted to choose an optimal data type and restrict values to the specified range.
 
     me 0..23: hour <- 17
 
