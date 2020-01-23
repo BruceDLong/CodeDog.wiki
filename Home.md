@@ -12,4 +12,4 @@ The first module creates C++ code for Linux-based systems.
 
 [[Basics: Data Types and Ownership|Basics: Data Types and Ownership]]
 
-[[Basics: Operators|Basics: Operators]]
+[[Basics: Operators and Assignment|Basics: Operators and Assignment]]
