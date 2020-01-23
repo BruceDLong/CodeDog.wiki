@@ -33,3 +33,5 @@ counter <-- 1      // shorthand for counter <- counter - 1
 multiplier <*- 2   // shorthand for multiplier <- multiplier * 2
 multiplier </- 2   // shorthand for multiplier <- multiplier / 2
 ```
+
+In CodeDog, operator precedence is the same as in C++ and most C-like languages.
