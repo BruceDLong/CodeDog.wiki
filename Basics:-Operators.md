@@ -21,6 +21,8 @@ The exception to the "<-" assignment is when assigning values to tags. Tags use 
 myInt == 5        // test for equality, this evaluates to true if myInt is 5
 counter != 10       // test for equality, this evaluates to true if counter is not 10
 ourObj1 === ourObj2   // test for pointer equality, this evaluates to true if both point to the same object
+
+There are also the standard <, <=, > and >= operators for comparison.
 ```
 ### Compound Assignments
 
