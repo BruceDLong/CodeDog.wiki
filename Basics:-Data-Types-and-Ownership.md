@@ -42,7 +42,9 @@ In CodeDog, variables are assigned an ownership type. The ownership type of an o
 
 An analogy for considering ownership types for the uninitiated is to think of a person as a class, we'll call her Susie. Susie has integral components, such as an arm or head, and these are represented in CodeDog ownership as type "me". It doesn't make sense to reference them as separate from Susie, they're an integral part of her. Those are "me"s.
 
-Susie's class may reference a belonging, such as a bike, that belongs to her but isn't an integral part of her (unless she commutes on it, in which case it may feel like an appendage!) This is represented in CodeDog ownership by "our", because it belongs to her but it isn't an integral part. It could be lent to someone else to make use of it but it isn't theirs to destroy, that right remains with Susie. She is the one that releases it from memory when it reaches the end of its life.
+Susie's class may reference a belonging, such as a bike, that belongs to her but isn't an integral part of her (unless she commutes on it, in which case it may feel like an appendage!) This is represented in CodeDog ownership by "my", because it belongs to her but it isn't an integral part. It could be lent to someone else to make use of it but it isn't theirs to destroy, that right remains with Susie. She is the one that releases it from memory when it reaches the end of its life.
+
+Susie's class may reference something that she shares with many different people, possibly at the same time. Like a bus, Susie uses the bus, but so do others. In CodeDog this ownership is "our". None of the users of "our" items have to destroy the "our" objects. The system will destroy them when the time is right.
 
 Finally Susie's class may also contain a reference to someone else's stuff, like Dad's car. Susie can use it but it's not hers to destroy. This is represented in CodeDog ownership as "their". It points to a reference in memory allocated somewhere else that Susie isn't responsible for releasing.
 
@@ -50,11 +52,11 @@ In CodeDog memory releasing is done for you, so you won't be manually releasing 
 
 ### Common ownership types
 
-**me** - a part of its parent class or function, this is the object itself on the stack. As soon as the parent class is erased from memory or the program exits the scope it's declared in, any "me" elements are released from memory. If no ownership type is specified, CodeDog will default to "me".
+**me** - a part of its class or function, this is the object itself as a local or global variable or an argument in a function. As soon as the object it is in is erased from memory or the program exits the scope it's declared in, any "me" elements are released from memory. If no ownership type is specified, CodeDog will default to "me".
 
-**our** - the "our" element is a small piece of memory on the stack that points to a location on the heap where the object itself is allocated. When the program exits the scope of an "our" element, the "our" element on the stack is freed, as well as the memory on the heap that it points to. When all pointers to a location are freed, so is the allocated memory on the heap. Analogous to a managed pointer in C++.
+**our** - the "our" element is a reference to a variable that other classes or functions may also have a reference to. When the program exits the scope of an "our" element, the "our" element on the stack is freed, but if other things are still referencing the same variable, the variable itself will not be freed. Only when all pointers to a location are freed will the referenced variable be freed. This is how most variables in Java work and in C++ codeDog implements and manages them as a shared pointer.
 
-**their** -  the "their" element is a small piece of memory on the stack that points to a location in memory on the heap that is managed by another class. In CodeDog "their" is less commonly used than "me" and "our", it is used primarily for pointers received from an API or another class. Analogous to an unmanaged pointer in C++.
+**their** -  the "their" element is a small piece of memory that points to a location in memory on the heap that is managed by another class. In CodeDog "their" is less commonly used than "me" and "our", it is used primarily for pointers received from an API or another class. Analogous to an unmanaged pointer in C++.
 
 ### Advanced ownership types
 
