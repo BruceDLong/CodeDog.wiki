@@ -14,4 +14,4 @@ The first module creates C++ code for Linux-based systems.
 
 [[Basics: Operators and Assignment|Basics: Operators and Assignment]]
 
-[[Basics: Conditionals & Loops|Basics: Conditionals & Loops]]
+[[Basics: Conditionals and Loops|Basics: Conditionals and Loops]]
