@@ -1,1 +1,1 @@
-[[Hello World! - your first CodeDog program]]
+[[Hello World! - your first CodeDog program|Hello World!]]
