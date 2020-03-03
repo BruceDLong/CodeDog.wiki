@@ -13,5 +13,3 @@ Welcome to the CodeDog wiki!
 [[Advanced CodeDog: Extending it]]
 
 [[Hello World! - your first CodeDog program|Hello World!]]
-
-[[Basics: Operators and Assignment|Basics: Operators and Assignment]]
