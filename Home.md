@@ -8,6 +8,14 @@ The first module creates C++ code for Linux-based systems.
 
 ### Wiki Contents
 
+[[Overview of a codeDog program]]
+
+[[Programming with CodeDog]]
+
+[[Some Useful Patterns]]
+
+[[Advanced CodeDog: Extending it]]
+
 [[Hello World! - your first CodeDog program|Hello World!]]
 
 [[Basics: Data Types and Ownership|Basics: Data Types and Ownership]]
