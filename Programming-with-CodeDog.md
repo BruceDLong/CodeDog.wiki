@@ -1,6 +1,7 @@
 
 * [[Basics: Data Types and Ownership]]
-        * Me, my, our, their, etc.
+        
+    * Me, my, our, their, etc.
 * Expressions
 * Classes
     * Models and Structs
