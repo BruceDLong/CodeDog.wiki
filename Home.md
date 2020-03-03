@@ -14,8 +14,6 @@ Welcome to the CodeDog wiki!
 
 [[Hello World! - your first CodeDog program|Hello World!]]
 
-[[Basics: Data Types and Ownership|Basics: Data Types and Ownership]]
-
 [[Basics: Operators and Assignment|Basics: Operators and Assignment]]
 
 [[Basics: Conditionals and Loops|Basics: Conditionals and Loops]]
