@@ -8,6 +8,8 @@ The first module creates C++ code for Linux-based systems.
 
 ### Wiki Contents
 
+[[What is CodeDog?]]
+
 [[Overview of a codeDog program]]
 
 [[Programming with CodeDog]]
