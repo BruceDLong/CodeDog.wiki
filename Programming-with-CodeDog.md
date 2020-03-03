@@ -12,6 +12,5 @@
 * Functions
     * Function definitions
     * Local variables and assignment
-    * ‘If’ and ‘switch’
     * [[Basics: Conditionals and Loops|Basics: Conditionals and Loops]]
 * Making parsers with string-structs
