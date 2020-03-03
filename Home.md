@@ -15,5 +15,3 @@ Welcome to the CodeDog wiki!
 [[Hello World! - your first CodeDog program|Hello World!]]
 
 [[Basics: Operators and Assignment|Basics: Operators and Assignment]]
-
-[[Basics: Conditionals and Loops|Basics: Conditionals and Loops]]
