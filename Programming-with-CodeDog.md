@@ -1,5 +1,5 @@
 
-* Basic types
+* [[Basics: Data Types and Ownership]]
 * Expressions
 * Classes
     * Models and Structs
