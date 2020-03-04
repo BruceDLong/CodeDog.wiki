@@ -15,4 +15,4 @@
     * Local variables 
     * [[Basics: Operators and Assignment]]
     * [[Basics: Conditionals and Loops|Basics: Conditionals and Loops]]
-* Making parsers with string-structs
+* [[How to have a parser generated]]
