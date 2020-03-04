@@ -18,11 +18,14 @@
     }
 ### How to parse a sequence 
     struct example{
+        me string: firstName
+        me string: middleName
+        me string: lastName
     }
     string example{
         >{>string: firstName > ws
-	   >string: middleName > ws
-           >string: lastName > ws
+	      >string: middleName > ws
+          >string: lastName > ws
         }
     }
 ### How to parse a list
