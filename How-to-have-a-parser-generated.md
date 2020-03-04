@@ -1,6 +1,44 @@
-* intro
-* how to parse an int
-* how to parse a string
-* how to parse a sequence
-* how to parse a list
-* how to parse alternatives
+### Intro
+
+### Basics
+
+### How to parse an int
+    struct example{
+        me int: age
+    }
+    string example{
+        >ws>int: age
+    }
+### How to parse a string
+    struct example{
+        me string: name
+    }
+    string example{
+        >ws>string: name
+    }
+### How to parse a sequence 
+    struct example{
+    }
+    string example{
+        >{>string: firstName > ws
+	   >string: middleName > ws
+           >string: lastName > ws
+        }
+    }
+### How to parse a list
+    struct example{
+        me Employee[list]: employees
+    }
+    string example{
+        >Employee[list]: employees
+    }
+### How to parse alternatives
+    struct example{
+        me mode[Mr, Ms, Dr]:title
+    }
+    string example{
+        >ws>[("Mr"<=> title=Mr;)
+	        |("Ms"<=> title=Ms;)
+	        |("Dr"<=> title=Dr;)
+        ]>ws
+    }
