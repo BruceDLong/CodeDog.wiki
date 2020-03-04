@@ -45,3 +45,15 @@
 	        |("Dr"<=> title=Dr;)
         ]>ws
     }
+### How to parse optionals
+    struct example{
+        me string: firstName
+        me string: middleName
+        me string: lastName
+    }
+    string example{
+        >{>string: firstName > ws
+	      >string[opt]: middleName > ws
+          >string: lastName > ws
+        }
+    }
