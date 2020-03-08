@@ -1,6 +1,6 @@
 * Tags
 * Buildspecs
 * Classes (models and structs and strings)
-* GLOBAL
+    * GLOBAL
 * Patterns
 * Programs vs libs
