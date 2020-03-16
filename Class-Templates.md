@@ -7,7 +7,7 @@
 
     struct GLOBAL{
         void: runProg()<-{
-            me List<int: append = slow> : intList
+            me List<int: append = slow>: intList
             intList.append(5)
         }
     }
