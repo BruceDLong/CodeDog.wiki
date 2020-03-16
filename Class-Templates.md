@@ -1,3 +1,5 @@
+Generic types can be made using class templates.
+
     struct myList1<nodeType>: implements = List specs = {append = fast}{
         void: append(me nodeType: item) <- {}
     }
