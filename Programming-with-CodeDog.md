@@ -7,6 +7,7 @@
     * Models and Structs
     * String
     * Constructing
+    * [[Class Templates]]
 * Fields
     * Variables
     * Modes and Flags
