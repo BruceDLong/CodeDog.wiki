@@ -57,3 +57,29 @@
           >string: lastName > ws
         }
     }
+
+### How to parse productions that aren't structs
+    struct Example{
+        me string: name
+        me int: streetNumber
+        me mode[N, S, E, W]: streetPrefix
+        me string: streetName
+        me mode[St, Pl, Ct, Ave]: streetSuffix
+        me string: city
+        me int: zipCode
+    }
+    string Address{
+        >int: streetNumber
+        >ws>[("N"<=> streetPrefix=N;)
+	    |("S"<=> streetPrefix=S;)
+	    |("E"<=> streetPrefix=E;)
+	    |("W"<=> streetPrefix=W;)
+            ][opt]
+        >ws>string: streetName
+        >ws>string: city
+        >ws>int: zipCode
+    }
+    string Example{
+        >ws>string: name
+        >ws>me Address
+    }
